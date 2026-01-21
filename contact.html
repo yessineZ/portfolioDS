@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Yessine Zouari</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">YZ</div>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="parcours.html">Parcours</a></li>
+                <li><a href="competences.html">Compétences</a></li>
+                <li><a href="experiences.html">Expériences</a></li>
+                <li><a href="evenements.html">Événements</a></li>
+                <li><a href="matieres.html">Projets</a></li>
+                <li><a href="passions.html">Passions</a></li>
+                <li><a href="quizz.html">Quizz</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="temoignages.html">Témoignages</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h1>Contactez-moi</h1>
+            <p>N'hésitez pas à me contacter pour toute question ou opportunité de collaboration.</p>
+
+            <form action="mailto:zouariyessine2@gmail.com" method="post" enctype="text/plain">
+                <div class="form-group">
+                    <label for="name">Nom complet *</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email *</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="subject">Sujet *</label>
+                    <input type="text" id="subject" name="subject" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Message *</label>
+                    <textarea id="message" name="message" required></textarea>
+                </div>
+
+                <button type="submit">Envoyer</button>
+            </form>
+
+            <section style="margin-top: 3rem;">
+                <h2>Informations de Contact</h2>
+                <div class="grid">
+                    <div class="card">
+                        <h3>Email</h3>
+                        <p>zouariyessine2@gmail.com</p>
+                    </div>
+                    <div class="card">
+                        <h3>Téléphone</h3>
+                        <p>56780421</p>
+                    </div>
+                    <div class="card">
+                        <h3>Localisation</h3>
+                        <p>Tunisie</p>
+                    </div>
+                    <div class="card">
+                        <h3>Portfolio</h3>
+                        <p><a href="https://misty-portfolio-one.vercel.app" target="_blank" style="color: #ff6b6b; text-decoration: none;">Visiter mon portfolio</a></p>
+                    </div>
+                </div>
+            </section>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Yessine Zouari. Tous droits réservés.</p>
+    </footer>
+</body>
+</html>
