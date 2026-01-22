@@ -17,7 +17,7 @@ body {
 header {
     background: #ffffff;
     box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
-    position: sticky;
+    position: sticky ; 
     top: 0;
     z-index: 1000;
     border-bottom: 3px solid #ff6b6b;
@@ -35,10 +35,8 @@ nav {
 .logo {
     font-size: 1.8rem;
     font-weight: 800;
-    background: linear-gradient(135deg, #ff6b6b 0%, #ee5a6f 100%);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
     background-clip: text;
+    color : rgb(231, 133, 22) ; 
 }
 
 nav ul {
@@ -59,21 +57,7 @@ nav a {
     position: relative;
 }
 
-nav a::after {
-    content: '';
-    position: absolute;
-    bottom: 0;
-    left: 50%;
-    width: 0;
-    height: 3px;
-    background: #ff6b6b;
-    transition: all 0.3s ease;
-    transform: translateX(-50%);
-}
 
-nav a:hover::after {
-    width: 80%;
-}
 
 nav a:hover {
     color: #ff6b6b;
@@ -253,7 +237,7 @@ h3 {
 }
 
 .skill-tag {
-    background: linear-gradient(135deg, #ff6b6b 0%, #ee5a6f 100%);
+    background: linear-gradient(#ff6b6b 0%, #ee5a6f 100%);
     color: white;
     padding: 0.7rem 1.5rem;
     border-radius: 25px;
@@ -264,7 +248,7 @@ h3 {
 }
 
 .skill-tag:hover {
-    transform: translateY(-3px) scale(1.05);
+    transform: translateY(-5px) scale(1.05);
     box-shadow: 0 6px 20px rgba(255, 107, 107, 0.4);
 }
 
@@ -280,11 +264,6 @@ h3 {
     border-left: 4px solid #ff6b6b;
 }
 
-.experience-item:last-child, .event-item:last-child, .project-item:last-child {
-    border-bottom: none;
-    margin-bottom: 0;
-    padding-bottom: 0;
-}
 
 .meta {
     color: #7f8c8d;
@@ -380,9 +359,7 @@ button:active {
     font-size: 1.3rem;
 }
 
-.options {
-    list-style: none;
-}
+
 
 .options li {
     margin-bottom: 1rem;
@@ -405,12 +382,6 @@ button:active {
     transform: translateX(10px);
 }
 
-.options input[type="radio"] {
-    width: auto;
-    margin-right: 1rem;
-    cursor: pointer;
-    accent-color: #ff6b6b;
-}
 
 .results {
     display: none;
@@ -446,7 +417,7 @@ button:active {
 }
 
 .testimonial {
-    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+    background: linear-gradient(#f8f9fa 0%, #e9ecef 100%);
     padding: 2.5rem;
     border-radius: 15px;
     margin-bottom: 2rem;
@@ -456,21 +427,9 @@ button:active {
     position: relative;
 }
 
-.testimonial::before {
-    content: '"';
-    position: absolute;
-    top: -10px;
-    left: 20px;
-    font-size: 100px;
-    color: rgba(102, 126, 234, 0.1);
-    font-family: serif;
-    line-height: 1;
-}
 
-.testimonial:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
-}
+
+
 
 .testimonial-author {
     font-weight: 700;
@@ -493,7 +452,6 @@ footer p {
 }
 
 ul {
-    list-style: none;
     padding-left: 0;
 }
 
@@ -517,9 +475,6 @@ ul li::before {
         gap: 1rem;
     }
     
-    nav ul {
-        justify-content: center;
-    }
     
     h1 {
         font-size: 2rem;
